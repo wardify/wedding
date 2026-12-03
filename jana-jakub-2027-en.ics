@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//stankovi.wedding//Save the date//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jana-jakub-20270710@stankovi.wedding
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Svatba - Jana & Jakub
+DESCRIPTION:We can’t wait to celebrate this day together with you.\n\nAll
+  the details will gradually appear at https://stankovi.wedding
+LOCATION:Barokní statek Benice\, Chrášťany\, Czechia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
